@@ -1,0 +1,56 @@
+WhirlDT source code research license
+Version 1.0
+Copyright © 2026 Márton Ferenczi (Moth Production)
+
+1. Scope
+
+This license covers the original WhirlDT source code, tests, build scripts
+and documentation in this repository to the extent that Márton Ferenczi
+holds the relevant rights. The measurement dataset is governed separately
+by DATA-LICENSE.md.
+
+2. Research permission
+
+You may copy, study, modify, compile and run the covered material for
+non-commercial scientific research. You may make private working copies
+and publish your own results, including benchmarks, plots and descriptions
+of your methods. Retain the copyright and license notices in your copies.
+
+3. Attribution
+
+In any paper, presentation or other public output based on the covered
+material, acknowledge Márton Ferenczi (Moth Production), name WhirlDT
+and include the project URL. Suggested wording follows.
+
+    WhirlDT by Márton Ferenczi (Moth Production)
+    https://github.com/edeori/WhammyDT-VST
+
+4. Other uses
+
+Obtain prior written permission for commercial use of the covered material,
+including incorporating it into a commercial product. You also need prior
+written permission to redistribute the covered material, modified versions
+or binaries you build from it, even free of charge. Other uses outside the
+grant above require separate permission.
+
+To request permission, contact Márton Ferenczi through
+https://github.com/edeori/WhammyDT-VST/issues and describe your intended use.
+Sharing a copy or summary of your research is welcome and optional.
+
+5. Finished plug-in and existing rights
+
+These terms do not change the terms for installing or using official
+WhirlDT binaries distributed by Moth Production, including their use in
+music production. They impose no conditions on audio created with the
+plug-in. They do not narrow rights already granted under another license,
+rights to view or fork this repository under GitHub's terms, or statutory
+exceptions and limitations.
+
+Third-party components retain their own licenses. See THIRD_PARTY_NOTICES.md
+and the notices accompanying those components. This license grants no
+additional rights to third-party material. All other rights are reserved.
+
+6. Warranty
+
+The covered material is provided as is, without warranties to the extent
+permitted by law.

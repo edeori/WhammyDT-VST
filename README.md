@@ -4,6 +4,22 @@ A JUCE-based VST3/AU/Standalone plugin that models the **DigiTech Whammy DT** pe
 Built by Moth Production. The goal isn't a pitch shifter that "sounds similar" — it's
 a digital model grounded in the measured response of the real hardware.
 
+## Research use and credit
+
+The [source license](LICENSE) permits non-commercial scientific research
+with the original WhirlDT code. The [data license](DATA-LICENSE.md) covers
+the separately supplied Whammy DT recordings, measurements and analysis files.
+Both allow publication of findings with credit to **Márton Ferenczi
+(Moth Production)** and a link to [WhirlDT](https://github.com/edeori/WhammyDT-VST).
+
+Please [request written permission](https://github.com/edeori/WhammyDT-VST/issues)
+before commercial use or redistribution of the code or data. Sharing a paper
+or a summary of your findings is welcome and optional.
+
+The terms for using official plug-in binaries and the music you make with
+them remain unchanged. [Third-party components](THIRD_PARTY_NOTICES.md)
+retain their own licenses.
+
 ## Interface
 
 The plugin recreates the pedal's physical layout as a functional model, not a skin of

@@ -1,5 +1,18 @@
 # Third-party notices
 
+## JUCE
+
+The build fetches [JUCE 8.0.4](https://github.com/juce-framework/JUCE/blob/8.0.4/LICENSE.md).
+Its framework modules are available under AGPLv3 or the applicable JUCE
+commercial license. The WhirlDT research licenses do not replace those terms.
+Check the applicable JUCE terms before distributing a combined build.
+
+## Fonts
+
+The bundled fonts are licensed under the SIL Open Font License. See the
+individual notices for [Barlow Condensed](Assets/Fonts/OFL-barlowcondensed.txt),
+[Oxanium](Assets/Fonts/OFL-oxanium.txt) and [Rajdhani](Assets/Fonts/OFL-rajdhani.txt).
+
 ## Signalsmith Stretch
 
 Copyright (c) 2022 Geraint Luff / Signalsmith Audio Ltd.
